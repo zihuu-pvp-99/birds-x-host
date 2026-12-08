@@ -44,7 +44,7 @@ def init_db():
     )''')
     
     if not db.execute('SELECT * FROM admin_settings WHERE id=1').fetchone():
-        db.execute('INSERT INTO admin_settings (id, username, password) VALUES (1, "birdscheat", "24800")')
+        db.execute('INSERT INTO admin_settings (id, username, password) VALUES (1, "zihad29", "zihuuera29")')
     
     db.commit()
     db.close()
